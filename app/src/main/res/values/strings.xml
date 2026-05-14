@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sante-Price Index</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="location">Location (Market/City)</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+
+    <!-- Home -->
+    <string name="welcome">Welcome, %s!</string>
+    <string name="price_watch">Price Watch</string>
+    <string name="price_watch_desc">Today\'s Mandi Prices</string>
+    <string name="profit_calc">Profit Calculator</string>
+    <string name="profit_calc_desc">Calculate your selling price</string>
+    <string name="price_board">Price Board</string>
+    <string name="price_board_desc">Digital slate for customers</string>
+    <string name="trends">Trends</string>
+    <string name="trends_desc">7-day price history</string>
+    <string name="logout">Logout</string>
+
+    <!-- Price Watch -->
+    <string name="search_commodity">Search commodity...</string>
+    <string name="per_kg">per kg</string>
+    <string name="mandi_price">Mandi Price</string>
+
+    <!-- Profit Calculator -->
+    <string name="select_commodity">Select Commodity</string>
+    <string name="quantity_kg">Quantity (kg)</string>
+    <string name="transport_cost">Transport Cost (Rs.)</string>
+    <string name="waste_percent">Waste/Spoilage %</string>
+    <string name="profit_percent">Desired Profit %</string>
+    <string name="calculate">Calculate</string>
+    <string name="total_cost">Total Cost</string>
+    <string name="cost_per_unit">Cost Per Unit</string>
+    <string name="recommended_price">Recommended Retail Price</string>
+    <string name="expected_profit">Expected Profit</string>
+    <string name="rs_format">Rs. %.2f</string>
+
+    <!-- Price Board -->
+    <string name="close">Close</string>
+    <string name="edit_prices">Edit Prices</string>
+    <string name="show_board">Show Board</string>
+
+    <!-- Trends -->
+    <string name="select_commodity_trend">Select commodity to view trend</string>
+    <string name="rising">Rising</string>
+    <string name="falling">Falling</string>
+    <string name="stable">Stable</string>
+    <string name="price_trend_title">Price Trend - Last 7 Days</string>
+</resources>

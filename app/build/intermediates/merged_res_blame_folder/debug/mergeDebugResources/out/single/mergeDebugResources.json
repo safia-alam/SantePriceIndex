@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_item_price_board.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/item_price_board.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_item_price.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/item_price.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/drawable_bg_rounded_edittext.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/drawable/bg_rounded_edittext.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_trends.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_trends.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_home.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/drawable_bg_trend_down.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/drawable/bg_trend_down.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_register.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_login.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_profit_calc.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_profit_calc.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/drawable_bg_trend_up.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/drawable/bg_trend_up.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_price_watch.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_price_watch.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/drawable_ic_placeholder.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/drawable/ic_placeholder.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/menu_menu_home.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/menu/menu_home.xml"
+    },
+    {
+        "merged": "com.example.santepriceindex.app-debug-37:/layout_activity_price_board.xml.flat",
+        "source": "com.example.santepriceindex.app-main-39:/layout/activity_price_board.xml"
+    }
+]
